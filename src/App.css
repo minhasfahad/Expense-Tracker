@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(248, 247, 247);
+    font-size: 16px;
+}
+
+.main {
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 0px 20px;
+}
+
+.heading {
+    text-align: center;
+}
+
+.main .heading h1 {
+    margin-bottom: 60px;
+}
+
+.balance h1,
+h4 {
+    padding: 0px;
+    margin: 0px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: white;
+    box-shadow: 2px 2px 5px grey;
+    margin: 20px 0px;
+}
+
+.cards h4 {
+    padding-top: 20px;
+}
+
+.cards p {
+    padding-bottom: 20px;
+    padding-top: 0px;
+    margin: 0px;
+}
+
+.border {
+    border-right: 1px solid rgba(152, 151, 151, 0.597);
+    align-items: center;
+    height: 70px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+@media screen and (max-width: 600px) {
+    .cards {
+        flex-direction: column;
+        /* stack vertically */
+        text-align: center;
+        /* center content */
+        padding: 10px;
+        /* add inner space */
+    }
+    .border {
+        border-right: none;
+        /* remove vertical line */
+        border-bottom: 1px solid rgba(152, 151, 151, 0.597);
+        /* horizontal line instead */
+        width: 100%;
+        height: 5px;
+        /* shrink height */
+        margin: 10px 0;
+        /* put space above/below */
+    }
+    .cards h4 {
+        padding-top: 10px;
+        /* less space for mobile */
+    }
+    .cards p {
+        padding-bottom: 10px;
+    }
+}
+
+.transction-list {
+    list-style-type: none;
+    padding: 0px;
+}
+
+.transction-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: white;
+    box-shadow: 2px 2px 5px grey;
+}
+
+.delete-btn {
+    display: inline;
+    /* background-color: red; */
+    color: white;
+    border: none;
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+}
+
+.history {
+    margin: 10px 0px;
+}
+
+.history button {
+    text-align: center;
+    cursor: pointer;
+}
+
+.plus {
+    border-right: 5px solid rgb(14, 181, 14);
+}
+
+.minus {
+    border-right: 5px solid rgb(255, 0, 0);
+}
+
+.transction-list span {
+    float: right;
+}
+
+.add-transaction input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0px;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(161, 121, 230);
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
